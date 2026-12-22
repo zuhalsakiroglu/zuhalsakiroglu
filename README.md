@@ -5,7 +5,7 @@
 
 ### Clinical AI Evaluation · AI Training · Digital Health
 
-*Bridging clinical expertise, artificial intelligence, and human-centered healthcare.*
+*Bridging clinical expertise, artificial intelligence, and human centered healthcare.*
 
 Berlin, Germany
 
