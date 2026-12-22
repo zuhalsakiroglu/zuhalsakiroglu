@@ -1,4 +1,4 @@
-
+![Zuhal Sakiroglu — Clinical AI Safety](profile-banner.png)
 <div align="center">
 
 # Zuhal Sakiroglu
