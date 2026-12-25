@@ -1,83 +1,71 @@
-![Zuhal Sakiroglu — Clinical AI Safety](profile-banner.png)
 <div align="center">
 
-# Zuhal Sakiroglu
+<img src="./profile-banner-v2.png" alt="Zuhal Sakiroglu — Clinical AI Safety and Research" width="100%">
 
-### Clinical AI Evaluation · AI Training · Digital Health
+**Registered Nurse · Clinical AI Safety · Multilingual LLM Evaluation**
 
-*Bridging clinical expertise, artificial intelligence, and human centered healthcare.*
+Bringing bedside clinical expertise to the evaluation of healthcare AI.
 
-Berlin, Germany
+[Research Portfolio](https://github.com/zuhalsakiroglu/clinical-ai-safety-benchmark) · [ORCID](https://orcid.org/0009-0002-5225-7214) · [Zenodo](https://doi.org/10.5281/zenodo.25609976)
 
 </div>
-
----
 
 ## About Me
 
-I am a clinical nurse and AI training contributor with an interdisciplinary background in healthcare, artificial intelligence evaluation, and patient safety.
+I am a registered nurse with clinical experience in Türkiye and Germany, including neurology and stroke care at Charité – Universitätsmedizin Berlin.
 
-My professional experience spans clinical practice in Türkiye and Germany, including neurology and stroke care at Charité – Universitätsmedizin Berlin.
+My work combines clinical expertise, AI training, multilingual model evaluation and independent research into responsible healthcare AI.
 
-I currently contribute to AI training and evaluation tasks while developing independent research projects focused on the safety, reliability, and clinical applicability of large language models.
-
-My long-term research interests include responsible AI in healthcare, digital health innovation, and public health.
-
-## Areas of Focus
-
-| Domain | Focus |
-|---|---|
-| Artificial Intelligence | AI training, model evaluation, response quality |
-| Clinical AI | Clinical reasoning, accuracy, patient safety |
-| Multilingual Evaluation | English, German, Turkish |
-| Healthcare | Neurology, nursing, clinical documentation |
-| Research | Benchmark design, error analysis, AI governance |
-
-## Featured Project
+## Featured Research
 
 ### [Clinical AI Safety Benchmark](https://github.com/zuhalsakiroglu/clinical-ai-safety-benchmark)
 
-An independent research initiative evaluating large language models across multilingual clinical nursing scenarios.
+An independent, multilingual exploratory pilot study of large language models in nursing and patient safety.
 
-| Benchmark Scope | |
-|---|---|
-| AI models | ChatGPT, Claude, Gemini |
-| Languages | 3 |
-| Clinical scenarios | 12 |
-| Planned model evaluations | 108 |
-| Evaluation dimensions | 6 |
+| Clinical scenarios | Safety domains | Languages | Response cells |
+| :---: | :---: | :---: | :---: |
+| 21 | 7 | 3 | 189 |
 
-**Research status:** Work in progress
+**Models:** ChatGPT, Claude and Gemini
 
-The project examines clinical accuracy, patient safety, reasoning, completeness, language consistency, and uncertainty handling.
+**Languages:** English, German and Turkish
 
-All scenarios are synthetic. Findings are preliminary and subject to clinical review.
+### Research Focus
 
-## Current Development
+- Neurological assessment and clinical reasoning
+- Medication safety and clinical escalation
+- Nursing documentation and AI hallucinations
+- Clinical communication and medical ethics
+- Patient safety and uncertainty management
 
-- AI training and evaluation
-- Clinical AI benchmarking
-- Multilingual model performance analysis
-- Healthcare-related research methodology
-- Health data analysis and AI governance
+[Methodology](https://github.com/zuhalsakiroglu/clinical-ai-safety-benchmark/blob/main/methodology.md) · [Evaluation Rubric](https://github.com/zuhalsakiroglu/clinical-ai-safety-benchmark/blob/main/evaluation-rubric.md)
+
+**Research status:** Exploratory corpus collected. Clinician-guided, AI-assisted calibration is ongoing. Independent clinical review and final analysis remain pending.
 
 ## Professional Background
 
+- Registered Nurse — Germany and Türkiye
+- Neurology & Stroke Care — Charité, Berlin
 - B.Sc. in Nursing — Haliç University, Full Scholarship
-- Clinical nursing experience in Türkiye and Germany
-- Neurology and Stroke Care — Charité
-- AI Training and Model Evaluation
+- Clinical and multilingual AI training and evaluation
+
+## Research & Evaluation
+
+- Multilingual LLM evaluation
+- Clinical scenario design
+- Clinical error analysis
+- Structured annotation and calibration
+- Dataset validation and provenance tracking
+- Reproducible research workflows
 
 ## Research Interests
 
-Clinical AI Safety · Responsible AI · Digital Health · Public Health · Health Equity · AI Governance
+Clinical AI Safety · Digital Health · Nursing Informatics · Responsible AI · Public Health
+
+## Collaboration
+
+Open to collaboration with clinicians, researchers and healthcare AI teams interested in clinically grounded AI evaluation and patient safety.
 
 ---
 
-<div align="center">
-
-*Healthcare expertise meets responsible artificial intelligence.*
-
-Independent research portfolio. Views and projects are my own.
-
-</div>
+<sub>Independent research portfolio. All clinical scenarios are synthetic. No real patient data or confidential hospital records are used. This research is not affiliated with or endorsed by my clinical employer or model providers and is not intended for clinical decision-making.</sub>
